@@ -112,6 +112,31 @@ public class ExamenAgenda {
         }
     }
 
+    private static void cuatroCorregido () {
+        ArrayList<String> grupos = new ArrayList<>();
+
+        for (Contacto c : agenda) {  // Añadir directamente los grupos que faltan dentro del nuevo arraylist, evitando así el hardcode del ejercicio 4, siendo felxible a la hora de añadir nuevos grupos.
+            if (!grupos.contains(c.getGrupo())) {
+                grupos.add(c.getGrupo());
+            }
+        }
+
+        for (String grupo : grupos) {
+            int c = 0;
+            for (Contacto contacto : agenda){
+                if (contacto.getGrupo().equalsIgnoreCase(grupo)){
+                    c++;
+                }
+            }
+            System.out.println(c + " " + grupo);
+        }
+
+
+        // PARA GUARDAR LOS VALORES (tenemos que saber la diferecncia entre vectores y arraylists
+        System.out.println("");
+        int [] c = new int[]
+    }
+
 
 
 

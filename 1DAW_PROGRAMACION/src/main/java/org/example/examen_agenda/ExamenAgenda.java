@@ -134,7 +134,7 @@ public class ExamenAgenda {
 
         // PARA GUARDAR LOS VALORES (tenemos que saber la diferecncia entre vectores y arraylists
         System.out.println("");
-        int [] c = new int[]
+        int [] c = new int[8];
     }
 
 
